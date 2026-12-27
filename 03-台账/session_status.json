@@ -1,0 +1,171 @@
+{
+ "ok": true,
+ "checkedAt": 1793065051,
+ "deep": false,
+ "summary": {
+  "ok": 4,
+  "warn": 0,
+  "expired": 1,
+  "unknown": 0
+ },
+ "items": [
+  {
+   "key": "kuaishou",
+   "name": "快手",
+   "desc": "星核科技支线·快手（每小时 30 分）",
+   "line": "在跑",
+   "kind": "cookie",
+   "status": "expired",
+   "daysLeft": null,
+   "message": "关键 cookie 不在：kuaishou.server.webday7_st（大概率已掉登录，要重扫）",
+   "detail": {
+    "profile": "C:\\Users\\YourName\\WorkBuddy\\yuqing\\_ref\\edge_profile",
+    "found": [],
+    "missing": [
+     "kuaishou.server.webday7_st"
+    ],
+    "errors": [],
+    "extra": [
+     {
+      "name": "did",
+      "present": true,
+      "days": 319.3
+     },
+     {
+      "name": "kwssectoken",
+      "present": false,
+      "days": null
+     }
+    ]
+   },
+   "costMs": 5
+  },
+  {
+   "key": "douyin",
+   "name": "抖音",
+   "desc": "星核科技支线·抖音（每小时 15 分）",
+   "line": "在跑",
+   "kind": "cookie",
+   "status": "ok",
+   "daysLeft": 59.2,
+   "message": "正常，最早 59.2 天后过期",
+   "detail": {
+    "profile": "C:\\Users\\YourName\\WorkBuddy\\yuqing\\_ref\\edge_profile",
+    "found": [
+     {
+      "name": "sessionid",
+      "session": false,
+      "days": 59.2
+     }
+    ],
+    "missing": [],
+    "errors": [],
+    "extra": [
+     {
+      "name": "sid_guard",
+      "present": true,
+      "days": 359.2
+     },
+     {
+      "name": "ttwid",
+      "present": true,
+      "days": 319.0
+     },
+     {
+      "name": "passport_csrf_token",
+      "present": true,
+      "days": 14.1
+     }
+    ]
+   },
+   "costMs": 10
+  },
+  {
+   "key": "weibo",
+   "name": "微博",
+   "desc": "星核科技微博线（每小时 45 分）",
+   "line": "在跑",
+   "kind": "cookie",
+   "status": "ok",
+   "daysLeft": 361.1,
+   "message": "正常，最早 361.1 天后过期",
+   "detail": {
+    "profile": "C:\\Users\\YourName\\WorkBuddy\\yuqing\\_ref\\edge_profile",
+    "found": [
+     {
+      "name": "SUB",
+      "session": false,
+      "days": 361.1
+     }
+    ],
+    "missing": [],
+    "errors": [],
+    "extra": [
+     {
+      "name": "SUBP",
+      "present": true,
+      "days": 3.1
+     },
+     {
+      "name": "WBPSESS",
+      "present": true,
+      "days": 0.1
+     }
+    ]
+   },
+   "costMs": 6
+  },
+  {
+   "key": "xhs",
+   "name": "小红书",
+   "desc": "知源线抓取账号（扫码登录）",
+   "line": "在跑",
+   "kind": "cookie",
+   "status": "ok",
+   "daysLeft": 354.1,
+   "message": "正常，最早 354.1 天后过期",
+   "detail": {
+    "profile": "C:\\Users\\YourName\\WorkBuddy\\yuqing\\_ref\\xhs_profile",
+    "found": [
+     {
+      "name": "web_session",
+      "session": false,
+      "days": 354.1
+     }
+    ],
+    "missing": [],
+    "errors": [],
+    "extra": [
+     {
+      "name": "a1",
+      "present": true,
+      "days": 318.3
+     },
+     {
+      "name": "webId",
+      "present": true,
+      "days": 318.3
+     },
+     {
+      "name": "id_token",
+      "present": true,
+      "days": 327.1
+     }
+    ]
+   },
+   "costMs": 12
+  },
+  {
+   "key": "yuqing",
+   "name": "云舆（云舆）",
+   "desc": "主线 + 知源线的数据源（账号密码登录）",
+   "line": "在跑",
+   "kind": "http",
+   "status": "ok",
+   "daysLeft": null,
+   "message": "云舆登录正常，能拉到数据",
+   "detail": {},
+   "costMs": 2949
+  }
+ ]
+}

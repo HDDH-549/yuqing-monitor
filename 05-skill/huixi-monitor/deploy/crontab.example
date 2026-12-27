@@ -1,0 +1,21 @@
+# 启元智驾舆情线 —— Linux crontab 模板
+#
+#   crontab -e   然后粘贴下面两行里的「正式」那行
+#   查看：crontab -l
+#   日志：tail -f /opt/huixi/scripts/logs/cron_huixi.log
+#
+# 前提：服务器时区必须是 Asia/Shanghai（deploy/install.sh 已设），否则会错点。
+# 说明：**时段判断在脚本内部**（HUIXI_PUSH_HOURS=8-21），所以这里就写「每小时一次」，
+#       不要自己拆成 8-21 点的 cron，否则改了配置两边就对不上。
+
+# ── 正式：每小时整点跑一轮（跟本机星核主线同一个点；纯 HTTP，不抢浏览器）──────
+0 * * * * cd /opt/huixi/scripts && /opt/huixi/.venv/bin/python src/run_huixi.py >> logs/cron_huixi.log 2>&1
+
+# ── 调试用：立即跑一次、看会推什么（不推送）─────────────────────────────
+# cd /opt/huixi/scripts && /opt/huixi/.venv/bin/python src/run_huixi.py --dry --limit 5
+
+# ── 可选：每天 09:00 记一行台账条数到日志（只看不推）──────────────────────
+# 0 9 * * * cd /opt/huixi/scripts && /opt/huixi/.venv/bin/python -c "import json,pathlib;d=json.loads(pathlib.Path('data/huixi_seen.json').read_text(encoding='utf-8'));print('已推台账',len(d.get('urls',{})),'条')" >> logs/cron_check.log 2>&1
+
+# ⚠ 同一条线在两处跑 = 群里收到两遍（台账不跨机器）。迁到云端后记得把本机
+#   WorkBuddy 定时任务「启元智驾·云舆播报」改成 PAUSED。

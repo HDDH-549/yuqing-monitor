@@ -1,0 +1,73 @@
+{
+  "file": "C:\\Users\\YourName\\.workbuddy\\workspace\\yuqing-v2\\docs\\星核科技舆情监测系统_开发进度报告_20260914.docx",
+  "checks": {
+    "zip_package": true,
+    "schema_validation": true
+  },
+  "file_identity": {
+    "resolved_path": "C:\\Users\\YourName\\.workbuddy\\workspace\\yuqing-v2\\docs\\星核科技舆情监测系统_开发进度报告_20260914.docx",
+    "size_bytes": 41568,
+    "mtime_ns": 1789368161288617600,
+    "sha256": "5783739e18a687ed1b0a2c878226a4fd571919a698a0668e18daa85ad207f201"
+  },
+  "size_bytes": 41568,
+  "ignorable_namespace_issues": [],
+  "table_pagination": {
+    "multi_row_tables": 4,
+    "rows_without_cant_split": 0,
+    "tables_without_repeat_header": 0
+  },
+  "native_charts": {
+    "reference_count": 0,
+    "resolved_chart_count": 0,
+    "editable_chart_count": 0,
+    "require_editable": false,
+    "charts": []
+  },
+  "font_size_scan": {
+    "max_font_pt": 96.0,
+    "finding_count": 0,
+    "findings": []
+  },
+  "hidden_text_runs": 0,
+  "media_files": 0,
+  "media_relationships": 0,
+  "schema_validation": {
+    "passed": true,
+    "exit_code": 0,
+    "output": "Paragraphs: 118 → 118 (0)\nAll validations PASSED!",
+    "mode": "strict"
+  },
+  "paragraphs": 39,
+  "tables": 4,
+  "inline_shapes": 0,
+  "visible_text_chars": 2647,
+  "risky_glyph_count": 0,
+  "unique_risky_glyphs": [],
+  "low_contrast_text_run_count": 0,
+  "low_contrast_text_runs": [],
+  "sections": [
+    {
+      "index": 1,
+      "page_width_mm": 210.01,
+      "page_height_mm": 297.0,
+      "top_margin_mm": 24.99,
+      "bottom_margin_mm": 24.99,
+      "left_margin_mm": 27.99,
+      "right_margin_mm": 27.99
+    }
+  ],
+  "status": "PASS",
+  "errors": [],
+  "warnings": [],
+  "validation_options": {
+    "strict_schema": true,
+    "strict_layout": true,
+    "strict_glyphs": true,
+    "template_preserve": false,
+    "require_editable_charts": false,
+    "schema_check": true,
+    "max_font_pt": 96.0,
+    "template_content_allowlist": null
+  }
+}

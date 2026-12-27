@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# 运行产物（可再生产）
+logs/
+out/
+_ref/
+*.log
+
+# 临时/调试
+*.tmp
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# 说明：03-台账/ 为快照的一部分（脱敏版里原始数据已清空为占位），保留入库

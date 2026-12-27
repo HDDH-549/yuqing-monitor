@@ -1,0 +1,11 @@
+# 舆情监测系统 v2 运行依赖（Python 3.10+）
+requests>=2.31
+playwright>=1.44
+pycryptodome>=3.20      # 云舆接口 AES 加密（原清单遗漏，2026-10-26 迁移时补）
+uiautomation>=2.0.29    # 微信线 UIA（comtypes 随装）
+python-docx>=1.1
+websockets>=13          # 企微智能机器人长连接（2026-10-26 新增「链接→模板」）
+
+# 浏览器内核：本机 Windows 用系统 Edge（settings.env EDGE_CHANNEL=msedge），
+# 无需 playwright install chromium；Linux 服务器部署才需要：
+#   python -m playwright install --with-deps chromium

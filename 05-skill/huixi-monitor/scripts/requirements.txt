@@ -1,0 +1,4 @@
+# 启元智驾线运行依赖（Python 3.10+）
+# 纯 HTTP + 文件读写：**不需要浏览器、不需要 playwright、不需要 Windows**（Linux 云服务器可直接跑）
+requests>=2.31
+pycryptodome>=3.20      # 云舆接口 AES 加密

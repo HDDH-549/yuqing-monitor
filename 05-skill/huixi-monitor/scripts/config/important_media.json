@@ -1,0 +1,2170 @@
+[
+ {
+  "name": "21世纪经济报道",
+  "tier": "TOP1",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "21世纪经济报道"
+  ]
+ },
+ {
+  "name": "36氪",
+  "tier": "TOP1",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "36氪"
+  ]
+ },
+ {
+  "name": "CSDN",
+  "tier": "TOP1",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "CSDN"
+  ]
+ },
+ {
+  "name": "IT之家",
+  "tier": "TOP1",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "IT之家"
+  ]
+ },
+ {
+  "name": "InfoQ",
+  "tier": "TOP1",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "InfoQ"
+  ]
+ },
+ {
+  "name": "上海证券报/中国证券网",
+  "tier": "TOP1",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "上海证券报/中国证券网",
+   "上海证券报",
+   "中国证券网"
+  ]
+ },
+ {
+  "name": "与非网",
+  "tier": "TOP1",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "与非网"
+  ]
+ },
+ {
+  "name": "中国电子报",
+  "tier": "TOP1",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "中国电子报"
+  ]
+ },
+ {
+  "name": "中国证券报/中证网",
+  "tier": "TOP1",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "中国证券报/中证网",
+   "中国证券报",
+   "中证网"
+  ]
+ },
+ {
+  "name": "人民日报",
+  "tier": "TOP1",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "人民日报"
+  ]
+ },
+ {
+  "name": "人民网",
+  "tier": "TOP1",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "人民网"
+  ]
+ },
+ {
+  "name": "人民网-上海",
+  "tier": "TOP1",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "人民网-上海",
+   "人民网",
+   "上海"
+  ]
+ },
+ {
+  "name": "北京日报",
+  "tier": "TOP1",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "北京日报"
+  ]
+ },
+ {
+  "name": "北京电视台",
+  "tier": "TOP1",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "北京电视台"
+  ]
+ },
+ {
+  "name": "半导体产业纵横",
+  "tier": "TOP1",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "半导体产业纵横"
+  ]
+ },
+ {
+  "name": "半导体行业观察",
+  "tier": "TOP1",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "半导体行业观察"
+  ]
+ },
+ {
+  "name": "华尔街见闻",
+  "tier": "TOP1",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "华尔街见闻"
+  ]
+ },
+ {
+  "name": "央视CCTV",
+  "tier": "TOP1",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "央视CCTV"
+  ]
+ },
+ {
+  "name": "央视财经",
+  "tier": "TOP1",
+  "platform": "视频号",
+  "note": "不放评论（需精选）",
+  "aliases": [
+   "央视财经"
+  ]
+ },
+ {
+  "name": "快科技",
+  "tier": "TOP1",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "快科技"
+  ]
+ },
+ {
+  "name": "投中网",
+  "tier": "TOP1",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "投中网"
+  ]
+ },
+ {
+  "name": "投资界",
+  "tier": "TOP1",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "投资界"
+  ]
+ },
+ {
+  "name": "新京报/贝壳财经",
+  "tier": "TOP1",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "新京报/贝壳财经",
+   "新京报",
+   "贝壳财经"
+  ]
+ },
+ {
+  "name": "新华社",
+  "tier": "TOP1",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "新华社"
+  ]
+ },
+ {
+  "name": "新华社 - 新华财经",
+  "tier": "TOP1",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "新华社 - 新华财经",
+   "新华社",
+   "新华财经"
+  ]
+ },
+ {
+  "name": "新华社上海分社",
+  "tier": "TOP1",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "新华社上海分社"
+  ]
+ },
+ {
+  "name": "新华网",
+  "tier": "TOP1",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "新华网"
+  ]
+ },
+ {
+  "name": "晚点",
+  "tier": "TOP1",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "晚点"
+  ]
+ },
+ {
+  "name": "澎湃",
+  "tier": "TOP1",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "澎湃"
+  ]
+ },
+ {
+  "name": "环球网",
+  "tier": "TOP1",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "环球网"
+  ]
+ },
+ {
+  "name": "电子工程专辑/EETimes",
+  "tier": "TOP1",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "电子工程专辑/EETimes",
+   "电子工程专辑",
+   "EETimes"
+  ]
+ },
+ {
+  "name": "界面",
+  "tier": "TOP1",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "界面"
+  ]
+ },
+ {
+  "name": "科创板日报",
+  "tier": "TOP1",
+  "platform": "微信",
+  "note": "不放评论",
+  "aliases": [
+   "科创板日报"
+  ]
+ },
+ {
+  "name": "科技日报",
+  "tier": "TOP1",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "科技日报"
+  ]
+ },
+ {
+  "name": "第一财经",
+  "tier": "TOP1",
+  "platform": "微信",
+  "note": "多评论（10）",
+  "aliases": [
+   "第一财经"
+  ]
+ },
+ {
+  "name": "芯东西/智东西",
+  "tier": "TOP1",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "芯东西/智东西",
+   "芯东西",
+   "智东西"
+  ]
+ },
+ {
+  "name": "芯智讯",
+  "tier": "TOP1",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "芯智讯"
+  ]
+ },
+ {
+  "name": "财新",
+  "tier": "TOP1",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "财新"
+  ]
+ },
+ {
+  "name": "财经",
+  "tier": "TOP1",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "财经"
+  ]
+ },
+ {
+  "name": "财联社",
+  "tier": "TOP1",
+  "platform": "微信",
+  "note": "不放评论",
+  "aliases": [
+   "财联社"
+  ]
+ },
+ {
+  "name": "量子位",
+  "tier": "TOP1",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "量子位"
+  ]
+ },
+ {
+  "name": "钛媒体",
+  "tier": "TOP1",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "钛媒体"
+  ]
+ },
+ {
+  "name": "集微网",
+  "tier": "TOP1",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "集微网"
+  ]
+ },
+ {
+  "name": "雷峰网",
+  "tier": "TOP1",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "雷峰网"
+  ]
+ },
+ {
+  "name": "51CTO",
+  "tier": "TOP2",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "51CTO"
+  ]
+ },
+ {
+  "name": "C114",
+  "tier": "TOP2",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "C114"
+  ]
+ },
+ {
+  "name": "CHIP新电脑",
+  "tier": "TOP2",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "CHIP新电脑"
+  ]
+ },
+ {
+  "name": "DOIT/DoStor",
+  "tier": "TOP2",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "DOIT/DoStor",
+   "DOIT",
+   "DoStor"
+  ]
+ },
+ {
+  "name": "IDC圈",
+  "tier": "TOP2",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "IDC圈"
+  ]
+ },
+ {
+  "name": "IT创事记",
+  "tier": "TOP2",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "IT创事记"
+  ]
+ },
+ {
+  "name": "IT技术分享-老张",
+  "tier": "TOP2",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "IT技术分享-老张",
+   "IT技术分享",
+   "老张"
+  ]
+ },
+ {
+  "name": "IT时报",
+  "tier": "TOP2",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "IT时报"
+  ]
+ },
+ {
+  "name": "PCHome",
+  "tier": "TOP2",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "PCHome"
+  ]
+ },
+ {
+  "name": "中关村在线",
+  "tier": "TOP2",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "中关村在线"
+  ]
+ },
+ {
+  "name": "中国基金报",
+  "tier": "TOP2",
+  "platform": "微信",
+  "note": "不放评论",
+  "aliases": [
+   "中国基金报"
+  ]
+ },
+ {
+  "name": "中国新闻周刊",
+  "tier": "TOP2",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "中国新闻周刊"
+  ]
+ },
+ {
+  "name": "中国新闻网",
+  "tier": "TOP2",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "中国新闻网"
+  ]
+ },
+ {
+  "name": "中国日报/China Daily",
+  "tier": "TOP2",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "中国日报/China Daily",
+   "中国日报",
+   "China Daily"
+  ]
+ },
+ {
+  "name": "中国科学报",
+  "tier": "TOP2",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "中国科学报"
+  ]
+ },
+ {
+  "name": "中国经营报",
+  "tier": "TOP2",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "中国经营报"
+  ]
+ },
+ {
+  "name": "中国网",
+  "tier": "TOP2",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "中国网"
+  ]
+ },
+ {
+  "name": "云头条",
+  "tier": "TOP2",
+  "platform": "微信",
+  "note": "多评论（10）",
+  "aliases": [
+   "云头条"
+  ]
+ },
+ {
+  "name": "人民邮电报",
+  "tier": "TOP2",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "人民邮电报"
+  ]
+ },
+ {
+  "name": "信创纵横",
+  "tier": "TOP2",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "信创纵横"
+  ]
+ },
+ {
+  "name": "全球半导体观察/集邦咨询",
+  "tier": "TOP2",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "全球半导体观察/集邦咨询",
+   "全球半导体观察",
+   "集邦咨询"
+  ]
+ },
+ {
+  "name": "凤凰科技",
+  "tier": "TOP2",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "凤凰科技"
+  ]
+ },
+ {
+  "name": "凤凰财经",
+  "tier": "TOP2",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "凤凰财经"
+  ]
+ },
+ {
+  "name": "北京商报",
+  "tier": "TOP2",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "北京商报"
+  ]
+ },
+ {
+  "name": "北京青年报",
+  "tier": "TOP2",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "北京青年报"
+  ]
+ },
+ {
+  "name": "华夏时报",
+  "tier": "TOP2",
+  "platform": "微信",
+  "note": "不放评论",
+  "aliases": [
+   "华夏时报"
+  ]
+ },
+ {
+  "name": "南方日报",
+  "tier": "TOP2",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "南方日报"
+  ]
+ },
+ {
+  "name": "南方都市报",
+  "tier": "TOP2",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "南方都市报"
+  ]
+ },
+ {
+  "name": "南方都市报/湾财社",
+  "tier": "TOP2",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "南方都市报/湾财社",
+   "南方都市报",
+   "湾财社"
+  ]
+ },
+ {
+  "name": "参考消息",
+  "tier": "TOP2",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "参考消息"
+  ]
+ },
+ {
+  "name": "和讯网",
+  "tier": "TOP2",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "和讯网"
+  ]
+ },
+ {
+  "name": "哈佛老徐",
+  "tier": "TOP2",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "哈佛老徐"
+  ]
+ },
+ {
+  "name": "天极网",
+  "tier": "TOP2",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "天极网"
+  ]
+ },
+ {
+  "name": "太平洋电脑网",
+  "tier": "TOP2",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "太平洋电脑网"
+  ]
+ },
+ {
+  "name": "央广网",
+  "tier": "TOP2",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "央广网"
+  ]
+ },
+ {
+  "name": "差评",
+  "tier": "TOP2",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "差评"
+  ]
+ },
+ {
+  "name": "广州日报",
+  "tier": "TOP2",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "广州日报"
+  ]
+ },
+ {
+  "name": "开源中国",
+  "tier": "TOP2",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "开源中国"
+  ]
+ },
+ {
+  "name": "微型计算机",
+  "tier": "TOP2",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "微型计算机"
+  ]
+ },
+ {
+  "name": "思否",
+  "tier": "TOP2",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "思否"
+  ]
+ },
+ {
+  "name": "懂芯",
+  "tier": "TOP2",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "懂芯"
+  ]
+ },
+ {
+  "name": "搜狐科技",
+  "tier": "TOP2",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "搜狐科技"
+  ]
+ },
+ {
+  "name": "搜狐财经",
+  "tier": "TOP2",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "搜狐财经"
+  ]
+ },
+ {
+  "name": "数智前线",
+  "tier": "TOP2",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "数智前线"
+  ]
+ },
+ {
+  "name": "文汇报",
+  "tier": "TOP2",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "文汇报"
+  ]
+ },
+ {
+  "name": "新浪科技",
+  "tier": "TOP2",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "新浪科技"
+  ]
+ },
+ {
+  "name": "新浪财经",
+  "tier": "TOP2",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "新浪财经"
+  ]
+ },
+ {
+  "name": "时代周报",
+  "tier": "TOP2",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "时代周报"
+  ]
+ },
+ {
+  "name": "时代财经",
+  "tier": "TOP2",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "时代财经"
+  ]
+ },
+ {
+  "name": "是说芯语",
+  "tier": "TOP2",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "是说芯语"
+  ]
+ },
+ {
+  "name": "架构师技术联盟",
+  "tier": "TOP2",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "架构师技术联盟"
+  ]
+ },
+ {
+  "name": "每日人物",
+  "tier": "TOP2",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "每日人物"
+  ]
+ },
+ {
+  "name": "每日经济新闻",
+  "tier": "TOP2",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "每日经济新闻"
+  ]
+ },
+ {
+  "name": "热点科技",
+  "tier": "TOP2",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "热点科技"
+  ]
+ },
+ {
+  "name": "电子创新网",
+  "tier": "TOP2",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "电子创新网"
+  ]
+ },
+ {
+  "name": "电子发烧友",
+  "tier": "TOP2",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "电子发烧友"
+  ]
+ },
+ {
+  "name": "电手",
+  "tier": "TOP2",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "电手"
+  ]
+ },
+ {
+  "name": "电脑报",
+  "tier": "TOP2",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "电脑报"
+  ]
+ },
+ {
+  "name": "经济参考报",
+  "tier": "TOP2",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "经济参考报"
+  ]
+ },
+ {
+  "name": "经济观察报",
+  "tier": "TOP2",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "经济观察报"
+  ]
+ },
+ {
+  "name": "网易智能",
+  "tier": "TOP2",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "网易智能"
+  ]
+ },
+ {
+  "name": "网易财经",
+  "tier": "TOP2",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "网易财经"
+  ]
+ },
+ {
+  "name": "老虎谈芯",
+  "tier": "TOP2",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "老虎谈芯"
+  ]
+ },
+ {
+  "name": "腾讯科技",
+  "tier": "TOP2",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "腾讯科技"
+  ]
+ },
+ {
+  "name": "腾讯财经",
+  "tier": "TOP2",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "腾讯财经"
+  ]
+ },
+ {
+  "name": "自主可控新事",
+  "tier": "TOP2",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "自主可控新事"
+  ]
+ },
+ {
+  "name": "至顶网",
+  "tier": "TOP2",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "至顶网"
+  ]
+ },
+ {
+  "name": "芯榜",
+  "tier": "TOP2",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "芯榜"
+  ]
+ },
+ {
+  "name": "蓝鲸",
+  "tier": "TOP2",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "蓝鲸"
+  ]
+ },
+ {
+  "name": "虎嗅",
+  "tier": "TOP2",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "虎嗅"
+  ]
+ },
+ {
+  "name": "观察者网",
+  "tier": "TOP2",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "观察者网"
+  ]
+ },
+ {
+  "name": "证券日报",
+  "tier": "TOP2",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "证券日报"
+  ]
+ },
+ {
+  "name": "证券时报",
+  "tier": "TOP2",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "证券时报"
+  ]
+ },
+ {
+  "name": "财经网",
+  "tier": "TOP2",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "财经网"
+  ]
+ },
+ {
+  "name": "超能网",
+  "tier": "TOP2",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "超能网"
+  ]
+ },
+ {
+  "name": "远川研究所",
+  "tier": "TOP2",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "远川研究所"
+  ]
+ },
+ {
+  "name": "通信世界",
+  "tier": "TOP2",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "通信世界"
+  ]
+ },
+ {
+  "name": "通信产业报/通信产业网",
+  "tier": "TOP2",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "通信产业报/通信产业网",
+   "通信产业报",
+   "通信产业网"
+  ]
+ },
+ {
+  "name": "通信瞭望",
+  "tier": "TOP2",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "通信瞭望"
+  ]
+ },
+ {
+  "name": "金融时报",
+  "tier": "TOP2",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "金融时报"
+  ]
+ },
+ {
+  "name": "CARA云中梧桐",
+  "tier": "TOP3",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "CARA云中梧桐"
+  ]
+ },
+ {
+  "name": "DeepInside",
+  "tier": "TOP3",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "DeepInside"
+  ]
+ },
+ {
+  "name": "DoNews",
+  "tier": "TOP3",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "DoNews"
+  ]
+ },
+ {
+  "name": "IPO看点",
+  "tier": "TOP3",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "IPO看点"
+  ]
+ },
+ {
+  "name": "IPO魔女",
+  "tier": "TOP3",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "IPO魔女"
+  ]
+ },
+ {
+  "name": "IT三剑客",
+  "tier": "TOP3",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "IT三剑客"
+  ]
+ },
+ {
+  "name": "Ofweek维科网",
+  "tier": "TOP3",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "Ofweek维科网"
+  ]
+ },
+ {
+  "name": "Z世代洞察",
+  "tier": "TOP3",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "Z世代洞察"
+  ]
+ },
+ {
+  "name": "上市报",
+  "tier": "TOP3",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "上市报"
+  ]
+ },
+ {
+  "name": "上池财观",
+  "tier": "TOP3",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "上池财观"
+  ]
+ },
+ {
+  "name": "中金在线",
+  "tier": "TOP3",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "中金在线"
+  ]
+ },
+ {
+  "name": "亚历山大and第欧根尼",
+  "tier": "TOP3",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "亚历山大and第欧根尼"
+  ]
+ },
+ {
+  "name": "全球投资机会",
+  "tier": "TOP3",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "全球投资机会"
+  ]
+ },
+ {
+  "name": "具身智能观察室",
+  "tier": "TOP3",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "具身智能观察室"
+  ]
+ },
+ {
+  "name": "凌通企业IPO",
+  "tier": "TOP3",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "凌通企业IPO"
+  ]
+ },
+ {
+  "name": "创业投资钱博士",
+  "tier": "TOP3",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "创业投资钱博士"
+  ]
+ },
+ {
+  "name": "半导财经",
+  "tier": "TOP3",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "半导财经"
+  ]
+ },
+ {
+  "name": "博望财经",
+  "tier": "TOP3",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "博望财经"
+  ]
+ },
+ {
+  "name": "叶荣添",
+  "tier": "TOP3",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "叶荣添"
+  ]
+ },
+ {
+  "name": "商业文化新时代网",
+  "tier": "TOP3",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "商业文化新时代网"
+  ]
+ },
+ {
+  "name": "商业文化杂志官微",
+  "tier": "TOP3",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "商业文化杂志官微"
+  ]
+ },
+ {
+  "name": "国产算力技术服务商",
+  "tier": "TOP3",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "国产算力技术服务商"
+  ]
+ },
+ {
+  "name": "基本面力场",
+  "tier": "TOP3",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "基本面力场"
+  ]
+ },
+ {
+  "name": "基本面解码",
+  "tier": "TOP3",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "基本面解码"
+  ]
+ },
+ {
+  "name": "大力财经",
+  "tier": "TOP3",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "大力财经"
+  ]
+ },
+ {
+  "name": "大地深沉而雄厚",
+  "tier": "TOP3",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "大地深沉而雄厚"
+  ]
+ },
+ {
+  "name": "大智慧",
+  "tier": "TOP3",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "大智慧"
+  ]
+ },
+ {
+  "name": "天下财经投资者",
+  "tier": "TOP3",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "天下财经投资者"
+  ]
+ },
+ {
+  "name": "女技术小羊",
+  "tier": "TOP3",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "女技术小羊"
+  ]
+ },
+ {
+  "name": "巴丹财经",
+  "tier": "TOP3",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "巴丹财经"
+  ]
+ },
+ {
+  "name": "摩斯IPO",
+  "tier": "TOP3",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "摩斯IPO"
+  ]
+ },
+ {
+  "name": "数智研究社",
+  "tier": "TOP3",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "数智研究社"
+  ]
+ },
+ {
+  "name": "新时代网",
+  "tier": "TOP3",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "新时代网"
+  ]
+ },
+ {
+  "name": "新浪网",
+  "tier": "TOP3",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "新浪网"
+  ]
+ },
+ {
+  "name": "新股雷达",
+  "tier": "TOP3",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "新股雷达"
+  ]
+ },
+ {
+  "name": "松石财经",
+  "tier": "TOP3",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "松石财经"
+  ]
+ },
+ {
+  "name": "橙子不糊涂",
+  "tier": "TOP3",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "橙子不糊涂"
+  ]
+ },
+ {
+  "name": "每日M财经",
+  "tier": "TOP3",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "每日M财经"
+  ]
+ },
+ {
+  "name": "泽云笔记",
+  "tier": "TOP3",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "泽云笔记"
+  ]
+ },
+ {
+  "name": "洪河闻道",
+  "tier": "TOP3",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "洪河闻道"
+  ]
+ },
+ {
+  "name": "浩海投研",
+  "tier": "TOP3",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "浩海投研"
+  ]
+ },
+ {
+  "name": "浩海投研Pro",
+  "tier": "TOP3",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "浩海投研Pro"
+  ]
+ },
+ {
+  "name": "浪潮资本IPO",
+  "tier": "TOP3",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "浪潮资本IPO"
+  ]
+ },
+ {
+  "name": "深算派",
+  "tier": "TOP3",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "深算派"
+  ]
+ },
+ {
+  "name": "火灵才经",
+  "tier": "TOP3",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "火灵才经"
+  ]
+ },
+ {
+  "name": "火灵财经",
+  "tier": "TOP3",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "火灵财经"
+  ]
+ },
+ {
+  "name": "火炼IPO",
+  "tier": "TOP3",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "火炼IPO"
+  ]
+ },
+ {
+  "name": "火线财经",
+  "tier": "TOP3",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "火线财经"
+  ]
+ },
+ {
+  "name": "王律观察",
+  "tier": "TOP3",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "王律观察"
+  ]
+ },
+ {
+  "name": "电子技术应用ChinaAET",
+  "tier": "TOP3",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "电子技术应用ChinaAET"
+  ]
+ },
+ {
+  "name": "电畔好物藏",
+  "tier": "TOP3",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "电畔好物藏"
+  ]
+ },
+ {
+  "name": "界面新闻",
+  "tier": "TOP3",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "界面新闻"
+  ]
+ },
+ {
+  "name": "皮海洲",
+  "tier": "TOP3",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "皮海洲"
+  ]
+ },
+ {
+  "name": "瞭望塔财经",
+  "tier": "TOP3",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "瞭望塔财经"
+  ]
+ },
+ {
+  "name": "硬件世界",
+  "tier": "TOP3",
+  "platform": "微信",
+  "note": "常出现负评（多平台）",
+  "aliases": [
+   "硬件世界"
+  ]
+ },
+ {
+  "name": "科技与消费",
+  "tier": "TOP3",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "科技与消费"
+  ]
+ },
+ {
+  "name": "竞合AI",
+  "tier": "TOP3",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "竞合AI"
+  ]
+ },
+ {
+  "name": "竞合人工智能",
+  "tier": "TOP3",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "竞合人工智能"
+  ]
+ },
+ {
+  "name": "翠鸟资本",
+  "tier": "TOP3",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "翠鸟资本"
+  ]
+ },
+ {
+  "name": "聪慧睿智的牛语鹰",
+  "tier": "TOP3",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "聪慧睿智的牛语鹰"
+  ]
+ },
+ {
+  "name": "股市财报风云",
+  "tier": "TOP3",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "股市财报风云"
+  ]
+ },
+ {
+  "name": "股海信息",
+  "tier": "TOP3",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "股海信息"
+  ]
+ },
+ {
+  "name": "艾瑞网",
+  "tier": "TOP3",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "艾瑞网"
+  ]
+ },
+ {
+  "name": "薪视角",
+  "tier": "TOP3",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "薪视角"
+  ]
+ },
+ {
+  "name": "财投研",
+  "tier": "TOP3",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "财投研"
+  ]
+ },
+ {
+  "name": "财报时间",
+  "tier": "TOP3",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "财报时间"
+  ]
+ },
+ {
+  "name": "财报风云",
+  "tier": "TOP3",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "财报风云"
+  ]
+ },
+ {
+  "name": "财报风云+",
+  "tier": "TOP3",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "财报风云+"
+  ]
+ },
+ {
+  "name": "财经红胡子",
+  "tier": "TOP3",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "财经红胡子"
+  ]
+ },
+ {
+  "name": "资市会",
+  "tier": "TOP3",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "资市会"
+  ]
+ },
+ {
+  "name": "资本江湖论",
+  "tier": "TOP3",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "资本江湖论"
+  ]
+ },
+ {
+  "name": "赶碳号",
+  "tier": "TOP3",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "赶碳号"
+  ]
+ },
+ {
+  "name": "金角财经",
+  "tier": "TOP3",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "金角财经"
+  ]
+ },
+ {
+  "name": "金通社",
+  "tier": "TOP3",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "金通社"
+  ]
+ },
+ {
+  "name": "金错刀",
+  "tier": "TOP3",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "金错刀"
+  ]
+ },
+ {
+  "name": "钱坤钱博士",
+  "tier": "TOP3",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "钱坤钱博士"
+  ]
+ },
+ {
+  "name": "铁云",
+  "tier": "TOP3",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "铁云"
+  ]
+ },
+ {
+  "name": "银莕财经",
+  "tier": "TOP3",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "银莕财经"
+  ]
+ },
+ {
+  "name": "闯关IPO",
+  "tier": "TOP3",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "闯关IPO"
+  ]
+ },
+ {
+  "name": "青叔财精",
+  "tier": "TOP3",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "青叔财精"
+  ]
+ },
+ {
+  "name": "领航财经资讯",
+  "tier": "TOP3",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "领航财经资讯"
+  ]
+ },
+ {
+  "name": "魔都王律",
+  "tier": "TOP3",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "魔都王律"
+  ]
+ },
+ {
+  "name": "鹰眼财报",
+  "tier": "TOP3",
+  "platform": "",
+  "note": "",
+  "aliases": [
+   "鹰眼财报"
+  ]
+ },
+ {
+  "name": "21世纪商业评论",
+  "tier": "账号",
+  "platform": "微博",
+  "note": "不放评论",
+  "aliases": [
+   "21世纪商业评论"
+  ]
+ },
+ {
+  "name": "Trader韭",
+  "tier": "账号",
+  "platform": "视频号",
+  "note": "正向博主",
+  "aliases": [
+   "Trader韭"
+  ]
+ },
+ {
+  "name": "wu2198",
+  "tier": "账号",
+  "platform": "微博",
+  "note": "热度高、会删评、铁粉",
+  "aliases": [
+   "wu2198"
+  ]
+ },
+ {
+  "name": "一份坤柳",
+  "tier": "账号",
+  "platform": "视频号",
+  "note": "常出现负评（易热门）",
+  "aliases": [
+   "一份坤柳"
+  ]
+ },
+ {
+  "name": "上海证券报",
+  "tier": "账号",
+  "platform": "微信",
+  "note": "不放评论",
+  "aliases": [
+   "上海证券报"
+  ]
+ },
+ {
+  "name": "上证盈视频",
+  "tier": "账号",
+  "platform": "视频号",
+  "note": "不放评论",
+  "aliases": [
+   "上证盈视频"
+  ]
+ },
+ {
+  "name": "中国证券报",
+  "tier": "账号",
+  "platform": "抖音",
+  "note": "会过滤",
+  "aliases": [
+   "中国证券报"
+  ]
+ },
+ {
+  "name": "你细品wow",
+  "tier": "账号",
+  "platform": "B站",
+  "note": "黑子",
+  "aliases": [
+   "你细品wow"
+  ]
+ },
+ {
+  "name": "凤凰weekly财经",
+  "tier": "账号",
+  "platform": "视频号",
+  "note": "负评多",
+  "aliases": [
+   "凤凰weekly财经"
+  ]
+ },
+ {
+  "name": "华夏基金",
+  "tier": "账号",
+  "platform": "视频号",
+  "note": "会放评论（需精选）",
+  "aliases": [
+   "华夏基金"
+  ]
+ },
+ {
+  "name": "咫尺观察",
+  "tier": "账号",
+  "platform": "微信",
+  "note": "不放评论",
+  "aliases": [
+   "咫尺观察"
+  ]
+ },
+ {
+  "name": "大河财立方",
+  "tier": "账号",
+  "platform": "微信",
+  "note": "财经博主（客户关注）",
+  "aliases": [
+   "大河财立方"
+  ]
+ },
+ {
+  "name": "天雨侠",
+  "tier": "账号",
+  "platform": "视频号",
+  "note": "常出现负评",
+  "aliases": [
+   "天雨侠"
+  ]
+ },
+ {
+  "name": "打工没有自由",
+  "tier": "账号",
+  "platform": "微信",
+  "note": "负面内容",
+  "aliases": [
+   "打工没有自由"
+  ]
+ },
+ {
+  "name": "捡垃圾的碎梦",
+  "tier": "账号",
+  "platform": "微信",
+  "note": "负面内容（多平台）",
+  "aliases": [
+   "捡垃圾的碎梦"
+  ]
+ },
+ {
+  "name": "智选DIY装机",
+  "tier": "账号",
+  "platform": "微信",
+  "note": "热度易上升，负评易出现",
+  "aliases": [
+   "智选DIY装机"
+  ]
+ },
+ {
+  "name": "机器之心",
+  "tier": "账号",
+  "platform": "微信",
+  "note": "会放评论（需精选）",
+  "aliases": [
+   "机器之心"
+  ]
+ },
+ {
+  "name": "格子灰",
+  "tier": "账号",
+  "platform": "脉脉",
+  "note": "黑子",
+  "aliases": [
+   "格子灰"
+  ]
+ },
+ {
+  "name": "梨视频",
+  "tier": "账号",
+  "platform": "微博",
+  "note": "常出现负评（易热门）",
+  "aliases": [
+   "梨视频"
+  ]
+ },
+ {
+  "name": "深科技",
+  "tier": "账号",
+  "platform": "微信",
+  "note": "热度高",
+  "aliases": [
+   "深科技"
+  ]
+ },
+ {
+  "name": "知危编辑部",
+  "tier": "账号",
+  "platform": "B站",
+  "note": "测评类博主",
+  "aliases": [
+   "知危编辑部"
+  ]
+ },
+ {
+  "name": "笔吧评测室",
+  "tier": "账号",
+  "platform": "微信",
+  "note": "测评类博主（多平台）",
+  "aliases": [
+   "笔吧评测室"
+  ]
+ },
+ {
+  "name": "红星资本局",
+  "tier": "账号",
+  "platform": "微信",
+  "note": "重要媒体（多平台）",
+  "aliases": [
+   "红星资本局"
+  ]
+ },
+ {
+  "name": "老张IT智习社",
+  "tier": "账号",
+  "platform": "微信",
+  "note": "常出现负评（客户熟悉媒体）",
+  "aliases": [
+   "老张IT智习社"
+  ]
+ },
+ {
+  "name": "舰长在上分呢",
+  "tier": "账号",
+  "platform": "B站",
+  "note": "测评类博主",
+  "aliases": [
+   "舰长在上分呢"
+  ]
+ },
+ {
+  "name": "芯师爷",
+  "tier": "账号",
+  "platform": "微信",
+  "note": "客户关注",
+  "aliases": [
+   "芯师爷"
+  ]
+ },
+ {
+  "name": "证券之星",
+  "tier": "账号",
+  "platform": "微信",
+  "note": "不放评论",
+  "aliases": [
+   "证券之星"
+  ]
+ },
+ {
+  "name": "诗与星空",
+  "tier": "账号",
+  "platform": "微信",
+  "note": "负面内容（多平台）",
+  "aliases": [
+   "诗与星空"
+  ]
+ },
+ {
+  "name": "财闻",
+  "tier": "账号",
+  "platform": "微信",
+  "note": "不放评论",
+  "aliases": [
+   "财闻"
+  ]
+ },
+ {
+  "name": "连线Insight",
+  "tier": "账号",
+  "platform": "微信",
+  "note": "不放评论",
+  "aliases": [
+   "连线Insight"
+  ]
+ },
+ {
+  "name": "风口财经",
+  "tier": "账号",
+  "platform": "视频号",
+  "note": "常出现负评",
+  "aliases": [
+   "风口财经"
+  ]
+ }
+]
